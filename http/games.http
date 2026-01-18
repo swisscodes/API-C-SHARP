@@ -1,0 +1,36 @@
+GET http://localhost:5066/games
+Accept: application/json
+
+
+###
+GET http://localhost:5066/games/1
+Accept: application/json
+
+###
+POST http://localhost:5066/games
+Content-Type: application/json
+
+{
+  "name": "New Game1",
+  "genreId": 1,
+  "price": 59.99,
+  "releaseDate": "2024-01-01"
+}
+
+###
+PUT http://localhost:5066/games/1
+Content-Type: application/json
+
+{
+  "name": "Updated Game again",
+  "genreId": 3,
+  "price": 69.99,
+  "releaseDate": "2024-02-01"
+}
+
+###
+DELETE http://localhost:5066/games/2
+
+###
+GET http://localhost:5066/genres
+Accept: application/json
